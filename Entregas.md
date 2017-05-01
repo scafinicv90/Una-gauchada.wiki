@@ -9,5 +9,8 @@ Entrega 1
 # Entrega 2
 
 Imagenes del modelo entidad-relacion
-![Imagen 1](https://docs.google.com/document/d/1ueg9yTmbUVRhdLJJb91MTPO1O4ZyBhfPifpLDkVt_i4/edit#)
-![Imagen 2](https://docs.google.com/document/d/12LUF0s8M86LqqhgG_DWp2R-45-OTIBclSs6zchoxTMM/edit#)
+
+* [Imagen 1](https://docs.google.com/document/d/1ueg9yTmbUVRhdLJJb91MTPO1O4ZyBhfPifpLDkVt_i4/edit)
+* [Imagen 2](https://docs.google.com/document/d/12LUF0s8M86LqqhgG_DWp2R-45-OTIBclSs6zchoxTMM/edit)
+
+
