@@ -13,4 +13,7 @@ Imagenes del modelo entidad-relacion
 * [Imagen 1](https://docs.google.com/document/d/1ueg9yTmbUVRhdLJJb91MTPO1O4ZyBhfPifpLDkVt_i4/edit)
 * [Imagen 2](https://docs.google.com/document/d/12LUF0s8M86LqqhgG_DWp2R-45-OTIBclSs6zchoxTMM/edit)
 
+# Entrega 3
 
+* [PGP](https://docs.google.com/document/d/10krsdzTdZVRDTfDeAoPKO7I3x-tBhvMDDrugMPbBwqA/edit#heading=h.1246jd1xqryt)
+* [Riesgos](https://docs.google.com/document/d/1MLS_nOHX4v4FKJL4CuDb8A7P_520i8XZDTODguaHilM/edit)
